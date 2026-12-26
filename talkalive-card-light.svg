@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 260" width="1280" height="260" role="img" aria-label="TalkAlive — Featured Open-Source Runtime (Light)">
+  <defs>
+    <linearGradient id="ta-light-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F6F8FA"/>
+    </linearGradient>
+    <clipPath id="ta-light-clip">
+      <rect width="1280" height="260" rx="14"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#ta-light-clip)">
+    <rect width="1280" height="260" fill="url(#ta-light-bg)"/>
+
+    <!-- Left accent rule -->
+    <rect x="0" y="34" width="4" height="192" rx="2" fill="#D95D28"/>
+
+    <!-- Left content -->
+    <g transform="translate(52, 46)">
+      <text x="0" y="14" fill="#C9521E" font-size="13" font-weight="600"
+            font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">Featured open-source project</text>
+
+      <text x="0" y="64" fill="#141E28" font-size="42" font-weight="700" letter-spacing="-0.025em"
+            font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">TalkAlive</text>
+
+      <text x="0" y="102" fill="#2A3A4A" font-size="17" font-weight="400"
+            font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif">Real-time 25fps WebRTC digital human runtime (MuseTalk / Wav2Lip)</text>
+      <text x="0" y="128" fill="#5A6B7C" font-size="15.5" font-weight="400"
+            font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif">with 9-state emotion choreography and a 60s zero-GPU browser demo.</text>
+
+      <text x="0" y="174" font-family="'SF Mono', Menlo, ui-monospace, monospace" font-size="13">
+        <tspan fill="#2E6FA3">github.com/dingguoliang8-eng/TalkAlive</tspan>
+        <tspan fill="#BDC9D5" dx="10">·</tspan>
+        <tspan fill="#5A6B7C" dx="10">Python</tspan>
+        <tspan fill="#BDC9D5" dx="10">·</tspan>
+        <tspan fill="#5A6B7C" dx="10">Apache-2.0</tspan>
+      </text>
+    </g>
+
+    <!-- Right 3 clean spec blocks -->
+    <g transform="translate(736, 48)">
+      <rect x="0" y="0" width="156" height="106" rx="10" fill="#F8FAFC" stroke="#DCE4EC" stroke-width="1"/>
+      <text x="18" y="44" fill="#141E28" font-size="25" font-weight="700"
+            font-family="'SF Mono', Menlo, ui-monospace, monospace">25 fps</text>
+      <text x="18" y="72" fill="#465667" font-size="12.5"
+            font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">WebRTC lip-sync</text>
+      <text x="18" y="90" fill="#708090" font-size="11.5"
+            font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">MuseTalk / Wav2Lip</text>
+
+      <rect x="168" y="0" width="156" height="106" rx="10" fill="#F8FAFC" stroke="#DCE4EC" stroke-width="1"/>
+      <text x="186" y="44" fill="#141E28" font-size="24" font-weight="700"
+            font-family="'SF Mono', Menlo, ui-monospace, monospace">9-state</text>
+      <text x="186" y="72" fill="#465667" font-size="12.5"
+            font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">Emotion motion</text>
+      <text x="186" y="90" fill="#708090" font-size="11.5"
+            font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">[emo:*] tags</text>
+
+      <rect x="336" y="0" width="156" height="106" rx="10" fill="#F8FAFC" stroke="#DCE4EC" stroke-width="1"/>
+      <text x="354" y="44" fill="#C9521E" font-size="25" font-weight="700"
+            font-family="'SF Mono', Menlo, ui-monospace, monospace">60 sec</text>
+      <text x="354" y="72" fill="#465667" font-size="12.5"
+            font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">Zero-GPU demo</text>
+      <text x="354" y="90" fill="#708090" font-size="11.5"
+            font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">Live in browser</text>
+
+      <rect x="0" y="124" width="492" height="44" rx="9" fill="#F2F6FA" stroke="#D5DFE8" stroke-width="1"/>
+      <text x="18" y="151" fill="#1E2C3B" font-size="13.5" font-weight="500"
+            font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">Open repository &amp; live browser demo</text>
+      <text x="474" y="151" text-anchor="end" fill="#2E6FA3" font-size="15" font-weight="600"
+            font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">↗</text>
+    </g>
+
+    <rect x="0.5" y="0.5" width="1279" height="259" rx="13.5" fill="none" stroke="#D5DFE8" stroke-width="1"/>
+  </g>
+</svg>

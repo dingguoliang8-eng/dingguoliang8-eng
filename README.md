@@ -1,84 +1,59 @@
-# Hi, I'm Ding Guoliang 👋
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./hero-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./hero-light.svg" />
+  <img alt="迟夜 · Dejavu — Ding Guoliang" src="./hero-light.svg" width="100%" />
+</picture>
 
-AI Application Engineer building production-ready LLM systems.
+<p align="center">
+  <a href="https://dingguoliang8-eng.github.io/TalkAlive/">Live Demo</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/dingguoliang8-eng/TalkAlive">TalkAlive</a>
+  &nbsp;·&nbsp;
+  <a href="https://dingguoliang.mintlify.site">Engineering Notes</a>
+  &nbsp;·&nbsp;
+  <a href="https://x.com/Dejavufs">X (@Dejavufs)</a>
+</p>
 
-I focus on designing and developing AI applications,
-including LLM-powered systems, RAG pipelines,
-AI Agents, and intelligent infrastructure.
+<br/>
 
-Currently exploring the path:
+I started in **Java backend engineering**, moved through **LLM applications and AI Agents**, and now focus on **algorithms and AI infrastructure** in Shanghai.
 
-Backend Engineer
-→ AI Application Engineer
-→ Agent System Engineer
-→ AI Runtime Engineer
+I prefer systems that actually run end to end over slides — **跑通再说。**
 
+---
 
-## 🚀 About Me
+### Featured Work
 
-- 🔭 Building AI applications and LLM-based products
-- 🌱 Exploring Agent systems, RAG architecture, and LLM infrastructure
-- 📝 Documenting my engineering journey and experiments
-- 🌏 Based in China
+<a href="https://github.com/dingguoliang8-eng/TalkAlive">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./talkalive-card-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./talkalive-card-light.svg" />
+    <img alt="TalkAlive — Real-time 25fps WebRTC digital human runtime" src="./talkalive-card-light.svg" width="100%" />
+  </picture>
+</a>
 
+<br/>
 
-## 🧠 Technical Focus
+| Project | What it is | Stack |
+| :--- | :--- | :--- |
+| [**TalkAlive**](https://github.com/dingguoliang8-eng/TalkAlive) | Real-time 25fps WebRTC digital human runtime (`MuseTalk` / `Wav2Lip`) with 9-state emotion choreography & [zero-GPU browser demo](https://dingguoliang8-eng.github.io/TalkAlive/) | Python · WebRTC |
+| [**researching-software-projects**](https://github.com/dingguoliang8-eng/researching-software-projects) | Agent Skill for staged software project research — overview, usage, evaluation, and source code | Agent Skill |
+| [**docs**](https://github.com/dingguoliang8-eng/docs) | Engineering notes, experiments, and architecture write-ups published at [dingguoliang.mintlify.site](https://dingguoliang.mintlify.site) | MDX · Mintlify |
 
-### AI Engineering
+---
 
-- Large Language Models (LLMs)
-- AI Agent Architecture
-- Retrieval-Augmented Generation (RAG)
-- Embedding & Reranking
-- Multimodal AI Systems
-- ASR / TTS Applications
+### Focus Areas
 
+| Runtime & Multimodal | Agent Systems | Backend & Infrastructure |
+| :--- | :--- | :--- |
+| WebRTC real-time streaming | Tool-use & workflow orchestration | Java backend foundations |
+| Talking-head synthesis (MuseTalk / Wav2Lip) | Reusable Agent Skills | Python AI services & runtime design |
+| ASR / TTS pipelines & emotion choreography | RAG & evaluation harnesses | Docker, Linux & GPU deployment |
 
-### Backend & Infrastructure
+---
 
-- Java Backend Engineering
-- Python AI Engineering
-- Docker & Linux
-- Model Deployment
-- Distributed System Design
+### Elsewhere
 
-
-### System Design
-
-- AI SaaS Architecture
-- Multi-tenant Systems
-- Production AI Platforms
-
-
-## 📚 AI Engineering Lab
-
-I document my engineering notes, experiments,
-and technical insights here:
-
-👉 https://dingguoliang.mintlify.site
-
-
-## 🔨 Featured Projects
-
-Coming soon:
-
-- AI Agent Systems
-- Production RAG Applications
-- LLM Infrastructure Experiments
-
-
-## 📖 Current Learning
-
-- Agent workflow design
-- LLM system evaluation
-- AI Runtime architecture
-- Open-source AI ecosystem
-
-
-## 🤝 Let's Connect
-
-Interested in:
-- LLM applications
-- AI Agents
-- AI infrastructure
-- Software architecture
+- **X / Twitter** — [@Dejavufs](https://x.com/Dejavufs) — late-night builds, AI infra notes, and open-source progress
+- **Notes** — [dingguoliang.mintlify.site](https://dingguoliang.mintlify.site) — engineering lab & write-ups
+- **Live Demo** — [dingguoliang8-eng.github.io/TalkAlive](https://dingguoliang8-eng.github.io/TalkAlive/) — try TalkAlive right in your browser
