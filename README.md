@@ -5,6 +5,8 @@
 </picture>
 
 <p align="center">
+  <a href="https://dejavufs.pages.dev/">Website</a>
+  &nbsp;·&nbsp;
   <a href="https://dingguoliang8-eng.github.io/TalkAlive/">Live Demo</a>
   &nbsp;·&nbsp;
   <a href="https://github.com/dingguoliang8-eng/TalkAlive">TalkAlive</a>
@@ -36,7 +38,7 @@ I prefer systems that actually run end to end over slides — **跑通再说。*
 
 | Project | What it is | Stack |
 | :--- | :--- | :--- |
-| [**TalkAlive**](https://github.com/dingguoliang8-eng/TalkAlive) | Real-time 25fps WebRTC digital human runtime (`MuseTalk` / `Wav2Lip`) with 9-state emotion choreography & [zero-GPU browser demo](https://dingguoliang8-eng.github.io/TalkAlive/) | Python · WebRTC |
+| [**TalkAlive**](https://github.com/dingguoliang8-eng/TalkAlive) | v1.0.0 real-time 25fps WebRTC digital human engine (`MuseTalk` / `Wav2Lip` / Studio control plane) — 10 open-source avatars, WebGL2 green-screen chroma key, 6-slot providers & [browser demo](https://dingguoliang8-eng.github.io/TalkAlive/) | Python · WebRTC |
 | [**researching-software-projects**](https://github.com/dingguoliang8-eng/researching-software-projects) | Agent Skill for staged software project research — overview, usage, evaluation, and source code | Agent Skill |
 | [**docs**](https://github.com/dingguoliang8-eng/docs) | Engineering notes, experiments, and architecture write-ups published at [dingguoliang.mintlify.site](https://dingguoliang.mintlify.site) | MDX · Mintlify |
 
@@ -54,6 +56,7 @@ I prefer systems that actually run end to end over slides — **跑通再说。*
 
 ### Elsewhere
 
+- **Website** — [dejavufs.pages.dev](https://dejavufs.pages.dev/) — personal profile & TalkAlive showcase
 - **X / Twitter** — [@Dejavufs](https://x.com/Dejavufs) — late-night builds, AI infra notes, and open-source progress
 - **Notes** — [dingguoliang.mintlify.site](https://dingguoliang.mintlify.site) — engineering lab & write-ups
 - **Live Demo** — [dingguoliang8-eng.github.io/TalkAlive](https://dingguoliang8-eng.github.io/TalkAlive/) — try TalkAlive right in your browser
